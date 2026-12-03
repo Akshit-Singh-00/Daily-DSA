@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0441-arranging-coins/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0445-add-two-numbers-ii) |
+| [0486-predict-the-winner](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0509-fibonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0455-assign-cookies/) | Easy |
+| [0486-predict-the-winner](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0500-keyboard-row](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0500-keyboard-row/) | Easy |
 | [0575-distribute-candies](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0575-distribute-candies/) | Easy |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0119-pascals-triangle-ii/) | Easy |
+| [0486-predict-the-winner](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0509-fibonacci-number) |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -424,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0342-power-of-four) |
 | [0390-elimination-game](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0390-elimination-game/) | Medium |
 | [0394-decode-string](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0394-decode-string) |
+| [0486-predict-the-winner](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0509-fibonacci-number) |
 ## Manacher
 | Problem Name | Difficulty |
@@ -506,4 +510,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0278-first-bad-version) |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0486-predict-the-winner/) | Medium |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0486-predict-the-winner/) | Medium |
+## Zero-Sum Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0486-predict-the-winner/) | Medium |
 <!---LeetCode Topics End-->
