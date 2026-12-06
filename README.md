@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0088-merge-sorted-array) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0168-excel-sheet-column-title) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0039-combination-sum) |
+| [0079-word-search](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0257-binary-tree-paths/) | Easy |
 ## Matrix
@@ -345,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0079-word-search) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0835-image-overlap](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0835-image-overlap) |
 ## Algorithm X
@@ -494,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Akshit-Singh-00/Daily-DSA/tree/master/0079-word-search) |
 | [0257-binary-tree-paths](https://github.com/Akshit-Singh-00/Daily-DSA/tree/main/0257-binary-tree-paths/) | Easy |
 ## Queue
 |  |
